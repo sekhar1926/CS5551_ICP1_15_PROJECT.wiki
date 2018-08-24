@@ -1,10 +1,15 @@
 ASE - In Class Programming 1
 
 Name       :  Adisekhar Raju Uppalapati
+
 class Id   :  55
+
 mail Id    :  auc2b@mail.umkc.edu
 
 Partner Id :  54
+
+Partner Name : venkata siva sai ram torlikonda
+
 Partner's Wiki Page:
 
 This wiki page shows the images of all software's installed.
