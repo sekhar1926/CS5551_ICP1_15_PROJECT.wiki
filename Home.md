@@ -8,6 +8,11 @@ Partner Id :  54
 Partner's Wiki Page:
 
 This wiki page shows the images of all software's installed.
-1. github_Desktop
+1. Github Desktop
 ![git_desktop](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/git%20Desktop.png?raw=true)
-
+2. git Bash
+![](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/git%20bash.png?raw=true)
+3.Zenhub
+![](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/zenhub.png?raw=true)
+4.Web Storm IDE
+![](       CS5551_ICP1_15_PROJECT/web storm.png     )
