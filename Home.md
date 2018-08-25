@@ -10,7 +10,7 @@ Partner Id :  54
 
 Partner Name : venkata siva sai ram torlikonda
 
-Partner's Wiki Page:
+Partner's Wiki Page:[https://github.com/sairamtorlikonda/CS5551_project/wiki/ASE-ICP_1](https://github.com/sairamtorlikonda/CS5551_project/wiki/ASE-ICP_1)
 
 This wiki page shows the images of all software's installed.
 
