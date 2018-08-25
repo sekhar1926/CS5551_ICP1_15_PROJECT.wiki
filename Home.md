@@ -8,6 +8,8 @@ mail Id    :  auc2b@mail.umkc.edu
 
 Partner Id :  54
 
+Partner mail Id : vtpr9@mail.umkc.edu
+
 Partner Name : venkata siva sai ram torlikonda
 
 Partner's Wiki Page:[https://github.com/sairamtorlikonda/CS5551_project/wiki/ASE-ICP_1](https://github.com/sairamtorlikonda/CS5551_project/wiki/ASE-ICP_1)
