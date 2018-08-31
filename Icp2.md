@@ -1,1 +1,1 @@
-https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/ICP2/Screenshot%20(80).png?raw=true
+https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/ICP2/documentation/Screenshot%20(80).png?raw=true
