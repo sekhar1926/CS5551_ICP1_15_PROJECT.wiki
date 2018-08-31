@@ -1,1 +1,24 @@
+ASE - In Class Programming 2
+
+Name       :  Adisekhar Raju Uppalapati
+
+class Id   :  55
+
+mail Id    :  auc2b@mail.umkc.edu
+
+Partner Id :  54
+
+Partner mail Id : vtpr9@mail.umkc.edu
+
+Partner Name : venkata siva sai ram torlikonda
+
+Partner's Wiki Page:
+
+Requirements:
+To create a single page application using bootstrap framework
+1.The page should have two text fields (i.e, state code and city name)
+2.Display weather details of city for next 5 hours.
+
+
+
 ![](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/ICP2/documentation/Screenshot%20(80).png?raw=true)
