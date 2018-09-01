@@ -22,3 +22,11 @@ To create a single page application using bootstrap framework
 source url:[https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/ICP2/source/test.html](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/ICP2/source/test.html)
 
 ![](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/ICP2/documentation/Screenshot%20(80).png?raw=true)
+
+Responsibility of Team member1: 50% of the code
+
+Responsibility of Team member2: 50% of the code
+
+
+
+References: http://api.wunderground.com/api/4bbbc25f4f5946dd/conditions/q/MO/kansas%20city.json https://jsfiddle.net/meghanagabhushan/t0fn3a6h/
