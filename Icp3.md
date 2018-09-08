@@ -33,4 +33,4 @@ Team member1: 50% of the code
 
 Team member2: 50% of the code
 
-Please find the Wiki link of Team member2: 
+Please find the Wiki link of Team member2: [https://github.com/sairamtorlikonda/CS5551_project/wiki/ICP_3](https://github.com/sairamtorlikonda/CS5551_project/wiki/ICP_3)
