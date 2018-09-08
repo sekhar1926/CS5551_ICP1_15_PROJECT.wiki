@@ -7,14 +7,14 @@ Created a key for accessing the nutrition details of any food item using Nutriti
 Key: 6b37f97500b283c512a147c47c0be9f8
 ID : fbf7ad82
 
-Api URL:
+Api URL:[https://api.nutritionix.com/v1_1/search/chicken?results=0:1&fields=*&appId=fbf7ad82&appKey=6b37f97500b283c512a147c47c0be9f8](https://api.nutritionix.com/v1_1/search/chicken?results=0:1&fields=*&appId=fbf7ad82&appKey=6b37f97500b283c512a147c47c0be9f8)
 
 Created a key for converting text to speech using IBM Watson service.
 
 UserName: 1fd7819a-e803-4a0e-8d31-190e063a41c4
 Password: D8V356kGXTbK
 
-Api URL:
+Api URL:[https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=1fd7819a-e803-4a0e-8d31-190e063a41c4&password=D8V356kGXTbK&text=chicken](https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=1fd7819a-e803-4a0e-8d31-190e063a41c4&password=D8V356kGXTbK&text=chicken)
 
 2.)To make an application using Nutritionix url to display following info:Calories and  Weight
 
