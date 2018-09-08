@@ -21,5 +21,16 @@ Api URL:
 To use Watson Text to speech api using the created Watson Text to speech URL to speak out the searched keyword.
 
 1.UI
+![https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/ICP3/Screenshot%20(82).png?raw=true](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/ICP3/Screenshot%20(82).png?raw=true)
+
+2.I have given input and it shows output as below
+![https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/ICP3/Screenshot%20(83).png?raw=true](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/ICP3/Screenshot%20(83).png?raw=true)
 
 
+Responsibilities
+
+Team member1: 50% of the code
+
+Team member2: 50% of the code
+
+Please find the Wiki link of Team member2: 
