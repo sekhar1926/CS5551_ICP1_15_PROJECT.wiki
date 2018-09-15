@@ -24,16 +24,25 @@ Requirements:
 
 source url:[https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/tree/master/Icp4/source](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/tree/master/Icp4/source)
 
-
+1.Login Activity page
 ![https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp4/documentation/Screenshot_20180914-215657.png?raw=true](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp4/documentation/Screenshot_20180914-215657.png?raw=true)
 
+2.Validation for credentials
+Displaying error message for wrong credentials.
 ![https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp4/documentation/Screenshot_20180914-215713.png?raw=true](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp4/documentation/Screenshot_20180914-215713.png?raw=true)
 
+3.Translate Activity page
 ![https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp4/documentation/Screenshot_20180914-215732.png?raw=true](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp4/documentation/Screenshot_20180914-215732.png?raw=true)
 
+4.Translating a English word welcome to telugu language.
 ![https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp4/documentation/Screenshot_20180914-215820.png?raw=true](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp4/documentation/Screenshot_20180914-215820.png?raw=true)
 
+5.Translating a English word welcome to French language.
 ![https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp4/documentation/Screenshot_20180914-215829.png?raw=true](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp4/documentation/Screenshot_20180914-215829.png?raw=true)
+
+By clicking logout button it will redirect to login page.
+
+Video url:[https://drive.google.com/open?id=1_Gw_7xDuJtH76J4HIv9m8s4WjfNyBACx](https://drive.google.com/open?id=1_Gw_7xDuJtH76J4HIv9m8s4WjfNyBACx)
 
 Responsibility of Team member1: 50% of the code
 
@@ -41,4 +50,6 @@ Responsibility of Team member2: 50% of the code
 
 
 
+
 References:
+[https://www.mkyong.com/android/android-spinner-drop-down-list-example/](https://www.mkyong.com/android/android-spinner-drop-down-list-example/)
