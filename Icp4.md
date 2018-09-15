@@ -49,7 +49,24 @@ Responsibility of Team member1: 50% of the code
 Responsibility of Team member2: 50% of the code
 
 
+1.)Differences between layouts
 
+LinearLayout means you can align views one by one (vertically/ horizontally).
+
+RelativeLayout means based on relation of views from its parents and other views.
+
+ConstraintLayout is similar to a RelativeLayout in that it uses relations to position and size widgets, but has additional flexibility and is easier to use in the Layout Editor
+
+2.)implicit activity call
+
+In intent filter you create action for you activity, so other app can call your activity
+
+Explicit activity call
+
+You make a call that indicate exactly which activity class
+
+3.)
+No,Android do not have main function. Android uses the java language, but executes using a modified runtime model. As others have said, there is a manifest included in each package. The launchpoint is specified in this manifest. Go to the android site and do the basic tutorials. This will get you up and running with an understanding of create/deploy/run process and the basic app life cycle.
 
 References:
 [https://www.mkyong.com/android/android-spinner-drop-down-list-example/](https://www.mkyong.com/android/android-spinner-drop-down-list-example/)
