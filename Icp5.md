@@ -23,4 +23,26 @@ source url:[https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/tree/master/Icp
 
 1.Created Api key using google developer platform which will be used for our location application
 
+![https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp5/documentation/Screenshot%20(102).png?raw=true](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp5/documentation/Screenshot%20(102).png?raw=true)
 
+2.changed Api key in strings.xml file which replaces in AndroidManifest.xml
+
+3.Screenshot shows mapsactivity code and output
+
+![https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp5/documentation/Screenshot%20(103).png?raw=true](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/blob/master/Icp5/documentation/Screenshot%20(103).png?raw=true)
+
+**Below code shows how to get current location of device and displays google marker title(i.e, lat and long)**
+
+` public void onMapReady (GoogleMap googleMap){
+
+        if (checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) {
+            LocationManager lm = (LocationManager) getSystemService(Context.LOCATION_SERVICE);
+            Location current = lm.getLastKnownLocation(LocationManager.GPS_PROVIDER);
+            if (current != null) {
+                LatLng coordinates = new LatLng(current.getLatitude(), current.getLongitude());
+                googleMap.addMarker(new MarkerOptions().position(coordinates)
+                        .title("Latitude :"+current.getLatitude()+" , Longitude :"+current.getLongitude()));
+                googleMap.moveCamera(CameraUpdateFactory.newLatLng(coordinates));
+            }
+        }
+        }`
