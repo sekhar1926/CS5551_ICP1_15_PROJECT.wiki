@@ -19,3 +19,8 @@ To Modify the MyMapsActivity class to display user’s current location with a m
 
 source url:[https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/tree/master/Icp5/source](https://github.com/sekhar1926/CS5551_ICP1_15_PROJECT/tree/master/Icp5/source)
 
+# code Explanation
+
+1.Created Api key using google developer platform which will be used for our location application
+
+
